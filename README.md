@@ -10,7 +10,7 @@ I build and maintain geospatial platforms, spatial databases and cloud infrastru
 
 ## Main work
 
-- **APROFIR Irrigation Platform** — Built from scratch in PHP and PostgreSQL. Manages hand-digitized irrigation pivot locations across Mato Grosso, Brazil. Key dataset for a federal water resources study.
+- **APROFIR Irrigation Platform** — Built from scratch in PHP and PostgreSQL. Manages hand-digitized irrigation pivot locations across Mato Grosso, Brazil. Key dataset for a state water resources study.
 - **GeoLibre backend** — Contributing to the backend of a fork of GeoLibre, a web-based GIS platform.
 
 ## Side projects
